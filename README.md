@@ -26,7 +26,7 @@ Version minimale : Gladys Assistant 5.1.
 
 1. Dans Gladys, ouvrez **Intégrations**, cherchez **Calendrier Tempo EDF** dans le catalogue et cliquez sur **Installer**. Vous pouvez aussi installer l'intégration depuis l'adresse de ce dépôt : `https://github.com/thomasissa-png/gladys-calendrier-tempo`.
 2. Une fois l'intégration démarrée, ouvrez son onglet **Découverte** et créez l'appareil **Calendrier Tempo EDF**. L'intégration ne crée jamais d'appareil seule.
-3. Pour le widget : **Tableau de bord > Modifier > Ajouter un widget**, puis **Prévisions Tempo**.
+3. Pour le widget : **Tableau de bord > Éditer > Ajouter un widget**, puis **Prévisions Tempo**.
 
 Les mises à jour s'installent en un clic depuis Gladys.
 
@@ -65,11 +65,11 @@ Gladys impose ses propres couleurs de widget : le bleu Tempo s'affiche en bleu �
 
 ## Déclencheurs de scène
 
-| Déclencheur                      | Quand                                                 | Filtre                             | Variables                                                      |
-| -------------------------------- | ----------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------- |
-| Couleur Tempo de demain annoncée | EDF vient de publier la couleur de demain (vers 11 h) | couleur                            | `couleur`, `date`                                              |
-| Jour rouge prévu                 | une date de J+2 à J+15 passe en rouge prévu           | fiabilité (`fiable`, `indicative`) | `date`, `jours_avant`, `probabilite_rouge` (en %), `fiabilite` |
-| Journée Tempo commencée          | à 6 h, début d'une journée Tempo                      | couleur                            | `couleur`, `date`                                              |
+| Déclencheur                      | Quand                                                             | Filtre                             | Variables                                                      |
+| -------------------------------- | ----------------------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------- |
+| Couleur Tempo de demain annoncée | La couleur de demain vient d'être publiée (par RTE, tôt le matin) | couleur                            | `couleur`, `date`                                              |
+| Jour rouge prévu                 | une date de J+2 à J+15 passe en rouge prévu                       | fiabilité (`fiable`, `indicative`) | `date`, `jours_avant`, `probabilite_rouge` (en %), `fiabilite` |
+| Journée Tempo commencée          | à 6 h, début d'une journée Tempo                                  | couleur                            | `couleur`, `date`                                              |
 
 Chaque événement n'est envoyé qu'une fois par transition, même après un redémarrage (le dernier état émis est gardé dans le dossier `/data` de l'intégration). À l'installation, l'état présent est seulement mémorisé : rien ne se déclenche. Si Gladys démarre après 7 h, « Journée Tempo commencée » n'est pas rattrapé pour ce jour-là.
 
