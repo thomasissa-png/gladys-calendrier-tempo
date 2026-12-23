@@ -26,7 +26,7 @@ Version minimale : Gladys Assistant 5.1.
 
 1. Dans Gladys, ouvrez **Intégrations**, cherchez **Calendrier Tempo EDF** dans le catalogue et cliquez sur **Installer**. Vous pouvez aussi installer l'intégration depuis l'adresse de ce dépôt : `https://github.com/thomasissa-png/gladys-calendrier-tempo`.
 2. Une fois l'intégration démarrée, ouvrez son onglet **Découverte** et créez l'appareil **Calendrier Tempo EDF**. L'intégration ne crée jamais d'appareil seule.
-3. Pour le widget : **Tableau de bord > Éditer > Ajouter un widget**, puis **Prévisions Tempo**.
+3. Pour le widget : **Tableau de bord > Éditer > Ajouter un widget** (sur téléphone : le « + » en bas de l'écran), puis **Prévisions Tempo**.
 
 Les mises à jour s'installent en un clic depuis Gladys.
 
